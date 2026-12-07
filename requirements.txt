@@ -1,0 +1,2 @@
+# Back-To-Gold simülasyon paketi yalnızca Python 3.9+ standart kütüphanesini kullanır.
+# Harici bağımlılık zorunlu değildir.
